@@ -27,6 +27,21 @@ npm run check           # mp check + staleness gate
 npm run test:e2e:rounds # the browser acceptance gate (headless three-tab run)
 ```
 
+Play by hand:
+The e2e gate runs through the in-tree engine — a fresh clone needs the one-time build sequence
+(**skap builds BEFORE engine; `vendor-engine` is a ROOT script**; engine's tsc resolves
+`skap/runtime`):
+
+```bash
+cd skap && npm install && npm run build
+cd ../engine && npm install && npm run build
+npm run vendor-engine   # repo root
+npm run check           # ends `staleness: clean`
+```
+
+Until then the staleness gate skips with a warning (by design); `npm run play` and `npm test` need
+no build at all — the engine runtime is vendored (`vendor/engine/`, pinned in its VERSION file).
+
 Play by hand: `npm run dev`, open the printed URL, type a name, **Create room**, share the code.
 The host tab IS the room — closing it ends the room; there is no migration.
 
