@@ -1,0 +1,523 @@
+{
+  "ok": true,
+  "checks": [
+    [
+      "authority hosts and claims the code",
+      true
+    ],
+    [
+      "second member on the authority (3)",
+      true
+    ],
+    [
+      "Bob traveled 13.66u under authority integration",
+      true
+    ],
+    [
+      "authority fired bullets (bulletsFired=52)",
+      true
+    ],
+    [
+      "Bob mirrors bullets in snapshots (maxBulletsSeen=6)",
+      true
+    ],
+    [
+      "block bubbles pop authority-side over the wire (blocks=1)",
+      true
+    ],
+    [
+      "magazines drain and auto-reload in sustained combat (reloads=1)",
+      true
+    ],
+    [
+      "the round ended in a kill/draft (kills=3)",
+      true
+    ],
+    [
+      "kill feed rendered the kill (feed=3)",
+      true
+    ],
+    [
+      "death fling armed on the blow kill (launches=3)",
+      true
+    ],
+    [
+      "straight trajectory: solver declines, no arcs fire (arcShots=0)",
+      true
+    ],
+    [
+      "trajectory hint dots render while aiming (hintDots=10)",
+      true
+    ],
+    [
+      "card picks applied to builds ({\"0\":[\"barrage\",\"poison\",\"deadeye\"],\"1\":[\"lifetap\"]})",
+      true
+    ],
+    [
+      "loop closed: round 3 is running after the draft",
+      true
+    ],
+    [
+      "third peer got a welcome baseline (3 players before him)",
+      true
+    ],
+    [
+      "authority now holds 3 members",
+      true
+    ],
+    [
+      "clients mirror the match settings (first to 3, 3 offers)",
+      true
+    ],
+    [
+      "draft time mirrors and the draft starts at it (dft 45/45, started at 45s)",
+      true
+    ],
+    [
+      "epic countdown ticks on every tab (ticks 9/12, GO 3/3)",
+      true
+    ],
+    [
+      "authority runs level 'maze', Bob mirrors it",
+      true
+    ],
+    [
+      "arena rotated between rounds (round1=ring → round2=crossfire; observed ring→crossfire→maze)",
+      true
+    ],
+    [
+      "client resets avatars on the round-start snap (roundStartResets=6)",
+      true
+    ],
+    [
+      "Cleo's seating mirrors the authority's join decision (spectator · joined in 'end')",
+      true
+    ],
+    [
+      "avatar rigs built in every slot, none failed",
+      true
+    ],
+    [
+      "authority relays Bob's speaking state",
+      true
+    ],
+    [
+      "Bob marks himself talking (plugin edge, local)",
+      true
+    ],
+    [
+      "authority mirrors Bob's cosmetics (melon + cap)",
+      true
+    ],
+    [
+      "Bob renders his own equipped look from the snapshot",
+      true
+    ],
+    [
+      "bullet views never warp on the client tab (warpMax=0.44u/hop)",
+      true
+    ],
+    [
+      "client interpolation active during a live round (interpMax=3)",
+      true
+    ],
+    [
+      "client prediction live + bounded (steps=655, errMax=2.39, staleErrMax=23.18, snap/blend/defer=7/1132/1120)",
+      true
+    ],
+    [
+      "test range boots into a fight with dummies (5 on 6 members)",
+      true
+    ],
+    [
+      "sandbox card grants apply instantly ({\"0\":[\"fastball\",\"moonboots\"]})",
+      true
+    ],
+    [
+      "the expanded pool's grant path works (moonboots in build)",
+      true
+    ],
+    [
+      "?level= swapped the sandbox arena to quarry ('quarry')",
+      true
+    ],
+    [
+      "OTS toggle flips view + swaps crosshair + camera drops to the shoulder rig (view=ots, cross=true, reticleHidden=true, camDist=4.9u)",
+      true
+    ],
+    [
+      "panel arena swap swaps the practice ground live ('crossfire')",
+      true
+    ],
+    [
+      "caught rounds parry back at their shooter (caught=3)",
+      true
+    ],
+    [
+      "a live bubble never bites its own catcher (hp=100, player minHp=null)",
+      true
+    ],
+    [
+      "decks catch falls and launch pads fire (deckHops=1, landY=0.7 of h=0.7, padFires=0→1)",
+      true
+    ],
+    [
+      "pitched shots hit grounded targets from a deck (note #5, target 5 hp 100→hit=true)",
+      true
+    ],
+    [
+      "pad left stick moves and trigger fires (2.13u, bullets=7)",
+      true
+    ],
+    [
+      "rounds leave the barrel, not the chest (muzzleSpawns=4)",
+      true
+    ],
+    [
+      "right stick swings the authority aim vector (dot=-1)",
+      true
+    ],
+    [
+      "pad talk/mute drives the voice gate (talk false→true→false, mute flipped)",
+      true
+    ],
+    [
+      "pad cycles the draft highlight and A confirms the pick (sel=1, sent=true, \"Pick sent…\")",
+      true
+    ],
+    [
+      "moving avatar stays in locomotion while one-shots play (base mid-hold=jog_fwd_loop_fit, moving-fire overlays=2, freeze tripwire=0)",
+      true
+    ],
+    [
+      "rigged gun rides the skinned hand, upright (parent=hand_r, up.y=1.00)",
+      true
+    ],
+    [
+      "every pool card renders a face chip (27)",
+      true
+    ],
+    [
+      "draft overlays render full card faces (3 svg on the drafted tab's page, drafted=[[0]])",
+      true
+    ],
+    [
+      "no script errors on the test-range tab",
+      true
+    ],
+    [
+      "no page errors on the test-range tab",
+      true
+    ],
+    [
+      "reticle lands under the cursor in a letterboxed window (320,360 of 1280×720)",
+      true
+    ],
+    [
+      "no script errors recorded on any tab (diag.errors)",
+      true
+    ],
+    [
+      "no page errors on Ada",
+      true
+    ],
+    [
+      "no page errors on Bob",
+      true
+    ],
+    [
+      "no page errors on Cleo",
+      true
+    ]
+  ],
+  "tabs": {
+    "ada": {
+      "role": "authority",
+      "code": "R3D001",
+      "youId": null,
+      "connected": true,
+      "memberCount": 3,
+      "phase": "matchend",
+      "roundN": 3,
+      "wins": {
+        "0": 0,
+        "1": 3,
+        "2": 0
+      },
+      "hp": {
+        "0": 0,
+        "1": 100,
+        "2": 100
+      },
+      "builds": {
+        "0": [
+          "barrage",
+          "poison",
+          "deadeye"
+        ],
+        "1": [
+          "lifetap"
+        ]
+      },
+      "kills": 3,
+      "bulletsFired": 52,
+      "maxBulletsSeen": 0,
+      "seesBaseline": 0,
+      "caught": 0,
+      "blocks": 1,
+      "reloads": 12,
+      "lastJoinPhase": "end",
+      "wn": 3,
+      "of": 3,
+      "lv": "maze",
+      "dft": 45,
+      "draftStartT": 45,
+      "countTicks": 9,
+      "countGo": 3,
+      "feed": 3,
+      "arcShots": 0,
+      "arcRise": 0,
+      "launches": 3,
+      "muzzleSpawns": 0,
+      "hintDots": 0,
+      "viewMode": "iso",
+      "otsLocked": false,
+      "movedFrom": [
+        13.35,
+        5.53
+      ],
+      "positions": {
+        "0": [
+          14.27,
+          13.23,
+          0
+        ],
+        "1": [
+          11.4,
+          9.24,
+          0
+        ],
+        "2": [
+          -5.53,
+          13.35,
+          0
+        ]
+      },
+      "spect": null,
+      "talkers": {
+        "1": true
+      },
+      "cos": {
+        "0": "classic:-",
+        "1": "melon:cap",
+        "2": "classic:-"
+      },
+      "bucks": 0,
+      "warpMax": 0,
+      "interpMax": 0,
+      "roundStartResets": 0,
+      "movedPath": {
+        "0": 81.1,
+        "1": 69.93
+      },
+      "pred": {
+        "steps": 0,
+        "errMax": 0,
+        "errMaxStale": 0,
+        "snaps": 0,
+        "blends": 0,
+        "defers": 0
+      },
+      "sandbox": false,
+      "dummies": 0,
+      "rigsBuilt": 8,
+      "rigsFailed": 0,
+      "rigsLastError": null,
+      "errors": []
+    },
+    "bob": {
+      "role": "client",
+      "code": null,
+      "youId": 1,
+      "connected": true,
+      "memberCount": 3,
+      "phase": "matchend",
+      "roundN": 3,
+      "wins": {},
+      "hp": {},
+      "builds": {
+        "0": [
+          "barrage",
+          "poison",
+          "deadeye"
+        ],
+        "1": [
+          "lifetap"
+        ]
+      },
+      "kills": 0,
+      "bulletsFired": 0,
+      "maxBulletsSeen": 6,
+      "seesBaseline": 2,
+      "caught": 0,
+      "blocks": 0,
+      "reloads": 0,
+      "lastJoinPhase": null,
+      "wn": 3,
+      "of": 3,
+      "lv": "maze",
+      "dft": 45,
+      "draftStartT": null,
+      "countTicks": 12,
+      "countGo": 3,
+      "feed": 3,
+      "arcShots": 0,
+      "arcRise": 0,
+      "launches": 0,
+      "muzzleSpawns": 0,
+      "hintDots": 0,
+      "viewMode": "iso",
+      "otsLocked": false,
+      "movedFrom": [
+        5.53,
+        13.35
+      ],
+      "positions": {
+        "0": [
+          14.27,
+          13.23
+        ],
+        "1": [
+          11.4,
+          9.24
+        ],
+        "2": [
+          -5.53,
+          13.35
+        ]
+      },
+      "spect": false,
+      "talkers": {
+        "1": true
+      },
+      "cos": {
+        "0": "classic:-",
+        "1": "melon:cap",
+        "2": "classic:-"
+      },
+      "bucks": 1050,
+      "warpMax": 0.44,
+      "interpMax": 3,
+      "roundStartResets": 6,
+      "movedPath": {},
+      "pred": {
+        "steps": 655,
+        "errMax": 2.39,
+        "errMaxStale": 23.18,
+        "snaps": 7,
+        "blends": 1132,
+        "defers": 1120
+      },
+      "sandbox": false,
+      "dummies": 0,
+      "rigsBuilt": 8,
+      "rigsFailed": 0,
+      "rigsLastError": null,
+      "errors": []
+    },
+    "cleo": {
+      "role": "client",
+      "code": null,
+      "youId": 2,
+      "connected": true,
+      "memberCount": 3,
+      "phase": "end",
+      "roundN": 3,
+      "wins": {},
+      "hp": {},
+      "builds": {
+        "0": [
+          "barrage",
+          "poison",
+          "deadeye"
+        ],
+        "1": [
+          "lifetap"
+        ]
+      },
+      "kills": 0,
+      "bulletsFired": 0,
+      "maxBulletsSeen": 0,
+      "seesBaseline": 3,
+      "caught": 0,
+      "blocks": 0,
+      "reloads": 0,
+      "lastJoinPhase": null,
+      "wn": 3,
+      "of": 3,
+      "lv": "maze",
+      "dft": 45,
+      "draftStartT": null,
+      "countTicks": 0,
+      "countGo": 0,
+      "feed": 0,
+      "arcShots": 0,
+      "arcRise": 0,
+      "launches": 0,
+      "muzzleSpawns": 0,
+      "hintDots": 0,
+      "viewMode": "iso",
+      "otsLocked": false,
+      "movedFrom": [
+        -5.53,
+        13.35
+      ],
+      "positions": {
+        "0": [
+          14.27,
+          13.23
+        ],
+        "1": [
+          11.4,
+          9.24
+        ],
+        "2": [
+          -5.53,
+          13.35
+        ]
+      },
+      "spect": true,
+      "talkers": {},
+      "cos": {
+        "0": "classic:-",
+        "1": "classic:-",
+        "2": "classic:-"
+      },
+      "bucks": 0,
+      "warpMax": 0,
+      "interpMax": 0,
+      "roundStartResets": 0,
+      "movedPath": {},
+      "pred": {
+        "steps": 0,
+        "errMax": 0,
+        "errMaxStale": 0,
+        "snaps": 0,
+        "blends": 0,
+        "defers": 0
+      },
+      "sandbox": false,
+      "dummies": 0,
+      "rigsBuilt": 0,
+      "rigsFailed": 0,
+      "rigsLastError": null,
+      "errors": []
+    }
+  },
+  "errors": {
+    "ada": [],
+    "bob": [],
+    "cleo": []
+  },
+  "note": ""
+}
